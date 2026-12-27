@@ -1,16 +1,16 @@
 # Decoding the Functional Roles of Register and High-Norm Patch Tokens in Vision Transformers
 
 This repository contains the code, paper, compact results, and provenance
-records for an anonymized research artifact studying null controls for sparse
-autoencoder (SAE) ablations at DINOv2 register tokens.
+records for our work on sparse autoencoder (SAE) ablations at DINOv2 register
+tokens, including the null controls.
+
+Paper: [arXiv:2610.03698](https://arxiv.org/abs/2610.03698). Read the
+[provenance warning](#provenance-warning) about the
+`registers_only` checkpoints.
 
 ## Model Weights
 https://huggingface.co/neelvarma/dinov2-saes 
 
-
-> **Release status:** the repository is private while the manuscript remains
-> double-blind. Keep the repository and draft release private until the review
-> process permits disclosure; final citation metadata can then be added.
 
 ## What is included
 
@@ -23,7 +23,7 @@ https://huggingface.co/neelvarma/dinov2-saes
 - `results/`: compact summaries, configs, cohort identifiers, figures, and
   outcome memos. Bulky per-image records and logs are kept in the release
   artifact.
-- `paper/`: the anonymized manuscript, bibliography, style file, and principal
+- `paper/`: a separate manuscript on the null controls, bibliography, style file, and principal
   figure.
 
 No ImageNet samples, Hugging Face base-model weights, credentials, local cache,
